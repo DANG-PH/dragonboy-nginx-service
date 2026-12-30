@@ -7,6 +7,8 @@ htpasswd
 # Backup data (không bao giờ commit data DB)
 backup/data/
 backup/*.log
+# logrotate nén log cũ thành backup.log.1.gz...; không ignore thì `git clean -fd` khi deploy xoá mất
+backup/*.log.*
 
 # rclone config (chứa OAuth token)
 rclone.conf
